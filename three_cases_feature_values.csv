@@ -1,0 +1,4 @@
+RevolvingUtilizationOfUnsecuredLines,age,NumberOfTime30-59DaysPastDueNotWorse,DebtRatio,MonthlyIncome,NumberOfOpenCreditLinesAndLoans,NumberOfTimes90DaysLate,NumberRealEstateLoansOrLines,NumberOfTime60-89DaysPastDueNotWorse,NumberOfDependents,case_type,true_label,predicted_prob_default
+0.013843976,59.0,0.0,0.10267398,5833.0,6.0,0.0,0.0,0.0,0.0,non_default,0,0.07219705730676651
+0.9999999,50.0,10.0,0.0,1350.0,0.0,10.0,0.0,10.0,0.0,default,1,0.9682238101959229
+0.221966777,51.0,1.0,2.27954302,2800.0,12.0,0.0,2.0,1.0,7.0,borderline,0,0.4999427795410156
